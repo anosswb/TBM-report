@@ -7,7 +7,8 @@
     { id: 'imad', name: 'IMAD OUATTAB', hash: 'fe9914538cd4ffc2a6222b0044177a498578346704bf5899e4f7c832678115ef' },
     { id: 'abdelfattah', name: 'ABDELFATTAH OUATTAB', hash: 'e0329e51253c209832ed92389061f9b5c28f682a20cb7a13a7878227c9d2786a' },
     { id: 'marouane', name: 'MAROUANE BEN MBAREK', hash: '71456c32607a138fbeec3733f70613d1ba136acda2f469f9e720c16dc456281a' },
-    { id: 'mohammed', name: 'MOHAMMED BERGHACH', hash: '9755c09f7b9169e4e69c574013c47be75f3c585a96ab58f64fff2ffeef277bcc' }
+    { id: 'mohammed', name: 'MOHAMMED BERGHACH', hash: '9755c09f7b9169e4e69c574013c47be75f3c585a96ab58f64fff2ffeef277bcc' },
+    { id: 'aziz', name: 'AZIZ ECHARIF', hash: '7bd6cb09d7f439f7fa3b4f3df1d9ad871e22ac217c1ad705deea978429e548de' }
   ];
   var OLD_DRAFT = 'tbm-report-draft-v1';       // single draft used before the portal existed
   var MIGRATED = 'tbm-migrated-v1';
